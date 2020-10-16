@@ -23,7 +23,7 @@ Although I've only ever used this to write games in [LÖVE][love] it has no LÖV
 
 If you squint you might mistake it for an [ECS][ecs], but it's not: there are no separate systems, only very smart `Component` instances registered with dumb `GameObject` instances.
 
-Nearly everything in the framework has an `update` method. Most things like having an `EventEmitter` instance to listen to.
+Nearly everything in the framework has an `update` method.
 
 ### How To Start
 
