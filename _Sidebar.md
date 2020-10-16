@@ -1,14 +1,15 @@
-[Home][]
-Fundamentals
+# [Home][]
+# Fundamentals
   - [`GameObject`][gob]
   - [`Component`][component]
   - [`GobsList`][gobsList]
   - [`EventEmitter`][eventEmitter]
   - [`SceneManager` and `Scene`][scenes]
   - [`Registry`][registry]
-Freebies
+# Freebies
   - [`StateMachine` and `State`][states]
   - [`Coroutine` and `CoroutineList`][coroutines]
+
 
 [home]: /drhayes/squeak.lua/wiki
 [gob]: /drhayes/squeak.lua/wiki/GameObject
