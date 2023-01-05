@@ -2,7 +2,9 @@
 
 These are all the things in the game. They are *mostly* containers for `Component`s. `Component`s do basically all of the heavy lifting of the game.
 
-`GameObject` has `x` and `y` properties for position. It also has `update` and `draw` methods. You almost never override those, you instead add `Component`s.
+`GameObject` has `x` and `y` properties for position. It also has `update` and `draw` and `sendMessage` methods. You probably won't need to override `update` and `draw` since you can add `Component`s that contain the actual logic, but maybe you don't need a whole `Component` for something that only works with one particular `GameObject`.
+
+`sendMessage` is a good way to tell a `GameObject` and all its `Component`s that something happened to this `GameObject`. Maybe the `GameObject` is an enemy that was stomped by the player; you could then send it a `stomp` message so it can play an animation, play sounds, change its AI, whatever.
 
 The methods to deal with `Component`s are:
 
@@ -17,7 +19,7 @@ The methods to deal with `Component`s are:
   * `gobAdded`: Called when the `GameObject` is added to a `GobsList`.
   * `gobRemoved`: Called when the `GameObject` is removed from a `GobsList`.
 
-`GameObject`s also have `update` and `draw` methods, but they only call the same methods on their contained `Component`s.
+`GameObject`s also have `update` and `draw` and `sendMessage` methods, but they only call the same methods on their contained `Component`s.
 
 
 

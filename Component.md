@@ -4,7 +4,7 @@ These do all the heavy lifting of the game.
 
 `Component` has two properties, `active` and `removeMe`. `active` defaults to `true`. `removeMe` defaults to `false`.
 
-If `active` is set to `false`, the `update` and `draw` methods of the `Component` will not be called by `GameObject`.
+If `active` is set to `false`, the `update` and `draw` and `onMessage` methods of the `Component` will not be called by `GameObject`.
 
 If `removeMe` is set to `true`, this `Component` will be removed after the next update cycle of its parent `GameObject`.
 
@@ -17,6 +17,8 @@ If `removeMe` is set to `true`, this `Component` will be removed after the next 
 Override `update` to have this `Component` do something every frame.
 
 Override `draw` to have this `Component` draw something every frame. If you need to draw relative to the parent `GameObject` you have access to it via the `parent` property.
+
+Override `onMessage` to have this `Component` respond to messages sent to its parent `GameObject`.
 
 `Component`s also have lifecycle methods:
 

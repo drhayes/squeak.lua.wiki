@@ -42,14 +42,15 @@ function love.draw()
 end
 ```
 
-First, you'd need a `SceneManager` instance. It takes an argument named `camera` that it will assign to any `Scene` instances you add to it. I don't know what your camera looks like, but I bet it's cool.
+First, you'd need a `SceneManager` instance. It takes an argument of an `eventBus`. That's my fancy name for a global-ish instance of `EventEmitter`. That way things in your code can know that there are things happening they might be interested in.
 
 ```lua
+local eventBus
 local sceneManager
 
 function love.load()
-  local camera = MyCoolCameraClass()
-  sceneManager = SceneManager(camera)
+  eventBus = EventEmitter()
+  sceneManager = SceneManager(eventBus)
 end
 ```
 
@@ -58,11 +59,12 @@ You'd probably next create a class derived from `Scene`. Let's pretend like that
 ```lua
 local InGame = Scene:extend()
 
+local eventBus
 local sceneManager
 
 function love.load()
-  local camera = MyCoolCameraClass()
-  sceneManager = SceneManager(camera)
+  eventBus = EventEmitter()
+  sceneManager = SceneManager(eventBus)
   local inGame = InGame()
   sceneManager:add(inGame)
 end
@@ -116,6 +118,7 @@ That's a fancy-looking skeleton you have there.
     - Squeak has nothing to say about input because it can't help make it easier, it would just get in the way of your custom solution.
   * What about globals?
     - Ew, yuck. You probably want a `Registry` instead.
+    - Or not, I dunno. The `Registry` might go away soon.
 
 ## But I Want an ECS!
 
