@@ -24,5 +24,5 @@ A `CoroutineList` maintains a list of `Coroutine` instances. As they complete an
 A `CoroutineList` has an `add` method. The `add` method takes a function that will be passed as the constructor argument to a `Coroutine`. See above for its arguments.
 
 
-[coroutine]: https://github.com/drhayes/squeak.lua/blob/main/squeak/coroutine.lua
+[coroutine]: https://github.com/drhayes/squeak.lua/blob/main/squeak/components/coroutine.lua
 [coroutineList]: https://github.com/drhayes/squeak.lua/blob/main/squeak/coroutineList.lua
