@@ -44,6 +44,6 @@ Additionally, `StateMachine` implements this `Component` lifecycle method:
 
 
 
-[stateMachine]: https://github.com/drhayes/squeak.lua/blob/main/squeak/stateMachine.lua
-[state]: https://github.com/drhayes/squeak.lua/blob/main/squeak/state.lua
+[stateMachine]: https://github.com/drhayes/squeak.lua/blob/main/squeak/components/stateMachine.lua
+[state]: https://github.com/drhayes/squeak.lua/blob/main/squeak/components/state.lua
 [fsm]: https://en.wikipedia.org/wiki/Finite-state_machine
